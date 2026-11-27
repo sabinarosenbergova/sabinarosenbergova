@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapping Memory of an Arctic Community — Sabina Rosenbergova</title>
+  <meta name="description" content="Pre-print by Tina Rosado, Sabina Rosenbergová and Dario Rodighiero on mapping two decades of Svalbardposten as a shared record of Longyearbyen's public conversation. Nightingale, issue 6, 2026.">
+  <meta name="author" content="Tina Rosado, Sabina Rosenbergová, Dario Rodighiero">
+  <meta name="citation_title" content="Mapping Memory of an Arctic Community">
+  <meta name="citation_author" content="Rosado, Tina">
+  <meta name="citation_author" content="Rosenbergová, Sabina">
+  <meta name="citation_author" content="Rodighiero, Dario">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_journal_title" content="Nightingale">
+  <meta name="citation_publisher" content="Data Visualization Society">
+  <meta name="citation_issue" content="6">
+  <meta name="citation_firstpage" content="26">
+  <meta name="citation_lastpage" content="27">
+  <meta property="og:title" content="Mapping Memory of an Arctic Community">
+  <meta property="og:image" content="https://sabinarosenbergova.com/images/mapping-memory/fig_001.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300;1,9..40,400&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    :root {
+      --font: "DM Sans", sans-serif;
+      --font-serif: "EB Garamond", Georgia, serif;
+      --accent: #2D6A5A;
+      --muted: rgba(0,0,0,0.5);
+      --rule: rgba(0,0,0,0.1);
+    }
+    html { font-size: 16px; }
+    body {
+      font-family: var(--font);
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: #111;
+      background: #fff;
+      margin: 0;
+    }
+    a { color: inherit; }
+
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 2rem 2rem 5rem; }
+
+    .topnav {
+      font-size: 0.8rem;
+      color: var(--muted);
+      padding-bottom: 0.8rem;
+      border-bottom: 1px solid rgba(0,0,0,0.15);
+    }
+    .topnav a { text-decoration: none; color: var(--muted); }
+    .topnav a:hover { color: #111; text-decoration: underline; }
+
+    article { max-width: 640px; margin: 3.2rem auto 0; }
+
+    .kicker {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(0,0,0,0.4);
+      margin-bottom: 0.9rem;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: 2.4rem;
+      line-height: 1.12;
+      margin: 0 0 1rem;
+    }
+    .authors { font-size: 0.88rem; color: rgba(0,0,0,0.6); }
+    .authors strong { font-weight: 500; color: #111; }
+    .venue {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 16.5px;
+      color: rgba(0,0,0,0.45);
+      border-left: 2px solid var(--accent);
+      padding-left: 10px;
+      margin: 1.3rem 0 0;
+      line-height: 1.4;
+    }
+
+    .actions { margin-top: 1.1rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .actions a, .actions button {
+      font: inherit;
+      font-size: 0.72rem;
+      letter-spacing: 0.02em;
+      color: var(--muted);
+      background: none;
+      border: 1px solid rgba(0,0,0,0.22);
+      border-radius: 2px;
+      padding: 0.18rem 0.5rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: color 0.12s, border-color 0.12s, background 0.12s;
+    }
+    .actions a::after { content: " ↗"; font-size: 0.75em; opacity: 0.6; }
+    .actions a:hover, .actions button:hover {
+      color: #111; border-color: rgba(0,0,0,0.55); background: rgba(0,0,0,0.03);
+    }
+    .cite-box {
+      display: none;
+      margin-top: 0.8rem;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: rgba(0,0,0,0.72);
+      background: rgba(45,106,90,0.05);
+      border-left: 2px solid var(--accent);
+      padding: 0.6rem 0.8rem;
+    }
+    .cite-box.open { display: block; }
+
+    .body {
+      margin-top: 2.6rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--rule);
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      line-height: 1.6;
+      color: #1a1a1a;
+      hyphens: auto;
+    }
+    .body p { margin: 0 0 1.1rem; }
+    .abstract p {
+      font-family: var(--font);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: rgba(0,0,0,0.72);
+      margin-bottom: 2rem;
+    }
+
+    figure { margin: 2.4rem -6rem; }
+    figure img { display: block; width: 100%; height: auto; }
+    figcaption {
+      font-family: var(--font);
+      font-size: 0.75rem;
+      line-height: 1.5;
+      color: rgba(0,0,0,0.5);
+      margin: 0.7rem 6rem 0;
+    }
+    .figure-group .grid {
+      display: grid;
+      grid-template-columns: 0.932fr 1.038fr 1.036fr;
+      gap: 0.5rem;
+      align-items: end;
+    }
+
+    h2 {
+      font-family: var(--font);
+      font-size: 0.72rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(0,0,0,0.4);
+      margin: 3rem 0 0.9rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--rule);
+    }
+    .references {
+      font-family: var(--font);
+      font-size: 0.8rem;
+      line-height: 1.6;
+      color: rgba(0,0,0,0.7);
+      padding-left: 1.2rem;
+      margin: 0;
+      hyphens: none;
+    }
+    .references li { margin-bottom: 0.5rem; }
+    .references a { color: var(--accent); text-decoration-color: rgba(45,106,90,0.35); text-underline-offset: 2px; word-break: break-word; }
+
+    .note {
+      font-size: 0.75rem;
+      line-height: 1.6;
+      color: rgba(0,0,0,0.45);
+      margin-top: 2.2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+    }
+    .note a { color: inherit; text-underline-offset: 2px; }
+
+    .back { margin-top: 2.6rem; font-size: 0.8rem; }
+    .back a { color: var(--accent); text-decoration-color: rgba(45,106,90,0.35); text-underline-offset: 3px; }
+
+    @media (max-width: 960px) {
+      figure { margin: 2.2rem 0; }
+      figcaption { margin: 0.7rem 0 0; }
+    }
+    @media (max-width: 600px) {
+      .wrap { padding: 1.5rem 1rem 4rem; }
+      article { margin-top: 2.2rem; }
+      h1 { font-size: 1.9rem; }
+      .body { font-size: 1.1rem; }
+      .figure-group .grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .topnav, .actions, .back { display: none; }
+      figure { margin: 1.5rem 0; }
+      figcaption { margin: 0.5rem 0 0; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="topnav"><a href="/">← Sabina Rosenbergova · Academic Portfolio</a></nav>
+
+  <article>
+    <div class="kicker">Pre-print · 2026 · Magazine article</div>
+    <h1>Mapping Memory of an Arctic Community</h1>
+    <div class="authors">Tina Rosado, <strong>Sabina Rosenbergová</strong>, Dario Rodighiero</div>
+    <p class="venue">Nightingale, issue 6 (Data Visualization Society), 26–27</p>
+
+    <div class="actions">
+      <button type="button" id="cite-btn" aria-expanded="false" aria-controls="cite-box">Cite</button>
+      <button type="button" onclick="window.print()">Print</button>
+      <a href="https://tinarosado.github.io/longyearbyen_workshop_AUG2026/" target="_blank">Map</a>
+      <a href="https://github.com/TinaRosado/longyearbyen_workshop_AUG2026" target="_blank">Data</a>
+      <a href="https://shop.datavisualizationsociety.org/products/nightingale-magazine-issue-6-time" target="_blank">Nightingale 6</a>
+    </div>
+    <div class="cite-box" id="cite-box">Rosado, Tina, Sabina Rosenbergová, and Dario Rodighiero. 2026. “Mapping Memory of an Arctic Community.” <em>Nightingale</em> (6): 26–27.</div>
+
+    <div class="body">
+      <div class="abstract"><p>The main settlement of the High Arctic archipelago of Svalbard, Longyearbyen, is home to about 2,500 residents. People arrive, stay a few years, and leave. Norwegians stay about six years on average, residents of other nationalities around four. The latter make up more than a third of the town and come from over 50 countries. When people leave, they take with them memories of why things are as they are. What endures is mostly the Svalbard shown to outsiders—through museums, research, and tourism—while the community’s everyday memory slips away.</p></div>
+
+      <p>A local newspaper like <em>Svalbardposten</em> cannot hold memories, but it keeps a continuous record of what a community has argued about and cared for. Our visualization turns this record into a synoptic map of a public conversation in constant reconfiguration. Drawing on Bruno Latour’s approach to mapping controversies, and on the weather map model that Dario Rodighiero developed with Jean Daniélou (2023), we clustered the newspaper’s articles from the last two decades (more than 16,700 articles, <em>Svalbardposten</em> 2006–2024; data in Rosado 2026) by semantic similarity, giving form to a network visualization where patterns of discourse emerge. Each cluster was labeled by a large language model and colored on a temperature scale: red marks current and emerging discourses; blue, those that once dominated and are now cooling. Readers can zoom from distant reading down to individual articles with titles, keywords, and short excerpts in both Norwegian and English.</p>
+
+      <figure>
+        <img src="/images/mapping-memory/fig_001.webp" alt="Network map of Svalbardposten articles drawn over contour lines, with labeled clusters such as local politics, coal mining, tourism, polar bears and avalanche risk, colored from red to blue" width="1600" height="1631" loading="lazy" decoding="async">
+        <figcaption>Figure 1. Network map of <em>Svalbardposten</em>, 2006–2024. Clusters of articles are colored on a temperature scale, from red (current and emerging discourses) to blue (discourses now cooling). Visualization by Tina Rosado, developed from her 2025 master’s thesis at Northeastern University in collaboration with Sabina Rosenbergová and Dario Rodighiero.</figcaption>
+      </figure>
+
+      <p>In August 2026, under unusually clear Arctic skies, we brought the network visualization to Longyearbyen to explore with residents how it might matter to them. At a participatory workshop hosted by Artica Svalbard, a local arts organization, attendees gathered in small groups around large prints of the map, exploring their own town’s public conversation. One short-term resident said, “It’s nice for me to see what the conversation was like in 2006.” Another described the map as offering a sense of continuity, something rare in a community always on the move.</p>
+
+      <figure class="figure-group">
+        <div class="grid">
+          <img src="/images/mapping-memory/fig_002a.webp" alt="Close-up of a printed cluster map with a green sticky note reading “should be divided into more sub-categories”" width="646" height="693" loading="lazy" decoding="async">
+          <img src="/images/mapping-memory/fig_002b.webp" alt="Workshop participants leaning over a long printed map unrolled on a table" width="655" height="631" loading="lazy" decoding="async">
+          <img src="/images/mapping-memory/fig_002c.webp" alt="Printed network map covered with green and orange sticky notes left by residents" width="655" height="632" loading="lazy" decoding="async">
+        </div>
+        <figcaption>Figure 2. Participatory workshop with residents at Artica Svalbard, Longyearbyen, August 2026.</figcaption>
+      </figure>
+
+      <p>That continuity has few other keepers. Longyearbyen’s museums present curated, necessarily selective versions of the past, partly shaped for a tourist gaze: wild nature, expeditions, coal mining. They do address some of the town’s present challenges, but rarely the everyday local debates residents have argued over recently. The map, by contrast, is meant for the people who live there: a shared record of local debates they can browse, discuss, and return to.</p>
+
+      <p>Yet on a global scale, this small town sits at the center of competing geopolitical interests. Svalbard belongs to Norway but is governed under the 1920 Svalbard Treaty, which grants citizens of all signatory states equal rights to economic activity. Norway and Russia have long asserted their presence here, first mainly through coal and increasingly through research and tourism. As Svalbard warms faster than almost anywhere on Earth and melting sea ice opens new shipping routes, its strategic weight keeps growing.</p>
+
+      <p>On a local scale, residents told us how decisions made in Oslo often overlook local needs. A 2022 rule requiring three years in a mainland Norwegian municipality has kept many foreign residents out of local elections. This leaves local representatives in a difficult position: they must explain a fluid, diverse community to a distant state. That is where workshop participants saw a role for the map. It offers evidence of what residents have actually discussed, which issues keep returning, and for how long. It lets the community be understood as it is, not only through the face it presents to visitors.</p>
+
+      <p>Like an actual weather map describing the current atmospheric situation, this visual method cannot tell us what comes next but shows which fronts are forming and which are fading. In a region of constant arrivals and departures, this visualization turns a newspaper’s archive into one of the few places where conversations stay and where newcomers can pick up the thread.</p>
+
+      <h2>References</h2>
+      <ol class="references">
+        <li>Rodighiero, Dario, and Jean Daniélou. 2023. “Weather Map: A Diachronic Visual Model for Controversy Mapping.” In <em>Zoomland: Exploring Scale in Digital History and Humanities</em>, edited by Florentina Armaselu and Andreas Fickers, 449–66. Berlin: De Gruyter. <a href="https://doi.org/10.1515/9783111317779-017">doi:10.1515/9783111317779-017</a>.</li>
+        <li>Rosado, Tina. 2026. “longyearbyen_workshop_AUG2026.” GitHub repository. <a href="https://github.com/TinaRosado/longyearbyen_workshop_AUG2026">https://github.com/TinaRosado/longyearbyen_workshop_AUG2026</a>.</li>
+        <li><em>Svalbardposten</em>. 2006–2024. Digital archive. Longyearbyen.</li>
+      </ol>
+
+      <p class="note" style="font-family: var(--font)">Pre-print. The version of record is published in <em>Nightingale</em>, issue 6 (Data Visualization Society, 2026), 26–27; small differences from that version may exist. Also available on <a href="https://dariorodighiero.com/mapping-memory-of-an-arctic-community" target="_blank">Dario Rodighiero’s site</a>.</p>
+    </div>
+
+    <div class="back"><a href="/">← Back to portfolio</a></div>
+  </article>
+
+</div>
+<script>
+  var btn = document.getElementById('cite-btn'), box = document.getElementById('cite-box');
+  btn.addEventListener('click', function () {
+    var open = box.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+</script>
+</body>
+</html>
